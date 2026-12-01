@@ -12,6 +12,7 @@
 
 ### 新增
 
+- `qtconsult/index.md` 分开服务模式与服务价值两层重写（模式：上课+陪跑 vs 顾问+实施；价值：提高认知 vs 提高经营效率；结构类似只指模式分段，价值不互换）
 - `qtconsult/index.md` 补商业模式：顾问费用 + 实施费用，与 qtclass 结构一一对应（理清→交付两段，共用提示词链条，计费单位不同）
 - 新增 `quanttide-tech/qtconsult/index.md`：企业咨询档案从 qtclass 分离（qtclass 提高认知、qtconsult 提高经营效率；服务围绕解决问题不围绕上课，商业模式不混用）；qtclass 侧同步清除企业内容（mechanism 删少数人路径条目与高姐案例、persona 删现实业务画像、content 删对应金句、index 关联补姊妹档案）
 - `quanttide-tech/qtclass/quotes.md` 定位改为营销金句及证据：删状态组（原话移入 mechanism 氛围段），每条补出处/证据；mechanism 补效率实测（单次 1~1.5 小时、反馈快于设计者预期）；index 买不买补短课时回答时间顾虑
