@@ -12,6 +12,7 @@
 
 ### 新增
 
+- 新增 `quanttide-tech/qtconsult/index.md`：企业咨询档案从 qtclass 分离（qtclass 提高认知、qtconsult 提高经营效率；服务围绕解决问题不围绕上课，商业模式不混用）；qtclass 侧同步清除企业内容（mechanism 删少数人路径条目与高姐案例、persona 删现实业务画像、content 删对应金句、index 关联补姊妹档案）
 - `quanttide-tech/qtclass/quotes.md` 定位改为营销金句及证据：删状态组（原话移入 mechanism 氛围段），每条补出处/证据；mechanism 补效率实测（单次 1~1.5 小时、反馈快于设计者预期）；index 买不买补短课时回答时间顾虑
 - `quanttide-tech/qtclass/` 补 11-30 深夜群讨论：content 补「料有两种：成品与过程（学生自发贴学习记录）」；mechanism 氛围自持补互荐工具实锤；persona 补画像被现场验证（价格敏感、自己摸路）
 - `quanttide-tech/qtclass/` 补「氛围自持」：mechanism 循环节记「设计者什么也没做，氛围自己起来」为机制成立的最强证据；quotes 状态组存原话
