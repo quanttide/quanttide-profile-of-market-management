@@ -12,6 +12,10 @@
 
 ### 新增
 
+- 新增 `quanttide-tech/qtcloud/index.md`：量潮云服务业务线，核心定位「隐性经验显性化、显性经验系统化」及营销云/课程云落位（quanttide-tech 业务线四家：qtdata、qtclass、qtcloud、qtconsult，qtdata 待建）
+
+### 新增
+
 - 删除全部交叉引用：qtclass/qtconsult 六篇与 qtconsult 正文里的「见 xxx.md」「方法论正本」「关联」节全部移除，单篇自足（出处标注保留）
 
 - `qtclass` 定整体逻辑：画像 → 内容 → 渠道 → 活动，依次从模糊到精确（index 正文开头点明、关联重排、content 重复条目合并）；`qtclass/activity.md` 活动方向按逻辑顺序排：演示 → 自媒体（官方发/学员自己发）→ 投放 → 拉新，每步素材与线索来自上一步、出口接回演示
