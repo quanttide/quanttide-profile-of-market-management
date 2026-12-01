@@ -73,5 +73,6 @@
 - 内容计划：qtclass/content.md（官方参考答案 + 学生案例）
 - 营销画像：qtclass/persona.md（浅用 AI 未编程者）
 - 渠道清单：qtclass/channel.md（投放与拉新、去哪找人）
+- 活动组织：qtclass/activity.md（节奏由土壤定、五种活动形态、开动前三问）
 - 姊妹档案：qtclass 同级 `qtconsult/index.md`（企业咨询，提高经营效率，围绕解决问题不围绕上课）
 - 内容与金句：qtclass/content.md（案例计划、库存与可直接引用的金句及证据）
