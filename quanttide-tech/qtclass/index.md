@@ -8,6 +8,8 @@
 
 素材提炼自课堂营销讨论。
 
+档案的整体逻辑：**画像 → 内容 → 渠道 → 活动，依次从模糊到精确**——先认人（模糊的人群轮廓），再定说什么（具体素材），再定去哪（具体去处），最后定怎么做（精确到顺序的动作）。
+
 ## 目标
 
 这个月把 AI 编程班卖出去。它是目前最重要的商业化班级，营销动作都服务这一件事。
@@ -69,10 +71,9 @@
 ## 关联
 
 - 上级档案：quanttide-tech/index.md（量潮科技营销）
+- 营销画像：qtclass/persona.md（浅用 AI 未编程者）——画像，最模糊
+- 内容与金句：qtclass/content.md（案例计划、库存与可直接引用的金句及证据）——内容
+- 渠道清单：qtclass/channel.md（投放与拉新、去哪找人）——渠道
+- 活动组织：qtclass/activity.md（节奏由土壤定、逻辑顺序、开动前三问）——活动，最精确
 - 机制设计：qtclass/mechanism.md（对上课的理解、作品的循环、学习路径）
-- 内容计划：qtclass/content.md（官方参考答案 + 学生案例）
-- 营销画像：qtclass/persona.md（浅用 AI 未编程者）
-- 渠道清单：qtclass/channel.md（投放与拉新、去哪找人）
-- 活动组织：qtclass/activity.md（节奏由土壤定、方向→细分、开动前三问）
 - 姊妹档案：qtclass 同级 `qtconsult/index.md`（企业咨询，提高经营效率，围绕解决问题不围绕上课）
-- 内容与金句：qtclass/content.md（案例计划、库存与可直接引用的金句及证据）
