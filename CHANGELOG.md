@@ -12,6 +12,7 @@
 
 ### 新增
 
+- `quanttide-tech/qtclass/activity.md` 改为「方向 → 细分」组织：自媒体（官方发/学员自己发）、投放、演示、拉新四方向
 - 新增 `quanttide-tech/qtclass/activity.md`：营销活动组织——节奏由土壤定不由日历定、五种长在土上的活动形态、开动前三问、日常与节拍分工（方法论指回 essay 的 grow-the-soil-first）
 - `qtconsult/index.md` 分开服务模式与服务价值两层重写（模式：上课+陪跑 vs 顾问+实施；价值：提高认知 vs 提高经营效率；结构类似只指模式分段，价值不互换）
 - `qtconsult/index.md` 补商业模式：顾问费用 + 实施费用，与 qtclass 结构一一对应（理清→交付两段，共用提示词链条，计费单位不同）
