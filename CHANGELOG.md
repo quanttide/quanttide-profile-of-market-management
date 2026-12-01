@@ -12,6 +12,8 @@
 
 ### 新增
 
+- 删除全部交叉引用：qtclass/qtconsult 六篇与 qtconsult 正文里的「见 xxx.md」「方法论正本」「关联」节全部移除，单篇自足（出处标注保留）
+
 - `qtclass` 定整体逻辑：画像 → 内容 → 渠道 → 活动，依次从模糊到精确（index 正文开头点明、关联重排、content 重复条目合并）；`qtclass/activity.md` 活动方向按逻辑顺序排：演示 → 自媒体（官方发/学员自己发）→ 投放 → 拉新，每步素材与线索来自上一步、出口接回演示
 - `quanttide-tech/qtclass/activity.md` 改为「方向 → 细分」组织：自媒体（官方发/学员自己发）、投放、演示、拉新四方向
 - 新增 `quanttide-tech/qtclass/activity.md`：营销活动组织——节奏由土壤定不由日历定、五种长在土上的活动形态、开动前三问、日常与节拍分工（方法论指回 essay 的 grow-the-soil-first）

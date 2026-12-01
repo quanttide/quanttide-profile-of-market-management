@@ -1,6 +1,6 @@
 # 营销活动组织
 
-组织原则一句话：营销活动不立项——先养土壤，让活动从土里长出来（方法论正本：quanttide-essay-of-market-management 的 `activity/grow-the-soil-first.md`）。
+组织原则一句话：营销活动不立项——先养土壤，让活动从土里长出来。
 
 ## 节奏：由土壤定，不由日历定
 
@@ -28,10 +28,3 @@
 ## 分工
 
 日常归班级机制（作品循环、收作业、选人带动），活动只管节拍——活动是把日常定期摊开一次，不是另起炉灶的项目。
-
-## 关联
-
-- 营销总纲：qtclass/index.md
-- 渠道清单：qtclass/channel.md
-- 机制设计：qtclass/mechanism.md
-- 方法论正本：quanttide-essay-of-market-management 的 `activity/grow-the-soil-first.md`
