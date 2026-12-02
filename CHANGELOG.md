@@ -12,6 +12,7 @@
 
 ### 新增
 
+- qtclass 三篇补 12-02 晚间提炼：`mechanism` 产品栈补「链条的形态是剧本」实证（明确主题→AI 出框架→微调，接近互动影院剧本）；`content` 短视频生产纪律补双件套格式与标实际时间；`activity`「学员自己发」补统一录制格式与堆一批案例
 - qtclass 四篇补 12-02 讨论提炼：`channel` 补载体迁移（文字/公众号/知乎 → 短视频/图文）与长短内容生命周期差异；`content` 新增「短视频生产纪律」（单条可丢弃、快发快淘汰、反馈走两头、系列迭代、自己操作录下来）、「每个作品是一个入口」补内容即课程；`mechanism`「作品的循环」补档案生产线（学习档案 → 课程研发档案 → 上架）；`activity` 新增「两轮与动手」（两轮法、demo 纪律、2 小时上限）
 - `quanttide-tech/qtcloud/index.md` 落位补课程侧实据：两级档案流水线，档案是官方内容的来源
 - 新增 `quanttide-tech/qtcloud/index.md`：量潮云服务业务线，核心定位「隐性经验显性化、显性经验系统化」及营销云/课程云落位（quanttide-tech 业务线四家：qtdata、qtclass、qtcloud、qtconsult，qtdata 待建）
