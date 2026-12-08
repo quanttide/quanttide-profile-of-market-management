@@ -12,7 +12,7 @@
 
 ### 新增
 
-- 新增 `quanttide-tech/qtdata/mcp/`、`quanttide-tech/qtclass/mcp/`：两个产品接入 WorkBuddy 的连接器资产包（connector-meta.json、mcp.json、token-schema.json、icon.svg、skills/*/SKILL.md、README），工具清单按各自 provider 的实际路由写；qtdata provider 无鉴权，可见范围只给企业内自用，qtclass 走 token 认证可提审，两包的 MCP Server 与主机地址待补
+- 新增 `quanttide-tech/qtdata/mcp/`、`quanttide-tech/qtclass/mcp/`：两个产品接入 WorkBuddy 的连接器资产包（connector-meta.json、mcp.json、token-schema.json、icon.svg、skills/*/SKILL.md、README），工具清单按各自 provider 的实际路由写；两包都按公开上线写，走 token 认证（provider 本身无鉴权，鉴权落在 MCP Server 上），MCP Server、令牌签发与主机地址待补
 - qtclass 三篇补 12-02 收尾提炼：`content` 质量观补百花齐放（同题异果，差异即吸引力）；`activity`「学员自己发」补铺开顺序（班长与助教先建反馈循环，收敛后扩大）；`mechanism` 产品栈补作品守不住、守得住的是上下文与生产线体系
 - qtclass 三篇补 12-02 晚间提炼：`mechanism` 产品栈补「链条的形态是剧本」实证（明确主题→AI 出框架→微调，接近互动影院剧本）；`content` 短视频生产纪律补双件套格式与标实际时间；`activity`「学员自己发」补统一录制格式与堆一批案例
 - qtclass 四篇补 12-02 讨论提炼：`channel` 补载体迁移（文字/公众号/知乎 → 短视频/图文）与长短内容生命周期差异；`content` 新增「短视频生产纪律」（单条可丢弃、快发快淘汰、反馈走两头、系列迭代、自己操作录下来）、「每个作品是一个入口」补内容即课程；`mechanism`「作品的循环」补档案生产线（学习档案 → 课程研发档案 → 上架）；`activity` 新增「两轮与动手」（两轮法、demo 纪律、2 小时上限）
