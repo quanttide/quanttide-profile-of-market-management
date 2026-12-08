@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "qtdata": {
+      "type": "streamableHttp",
+      "url": "https://<待部署主机>/qtdata/mcp",
+      "timeout": 300000
+    }
+  }
+}
